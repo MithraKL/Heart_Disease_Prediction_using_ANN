@@ -1,0 +1,25 @@
+# Core
+numpy>=1.23.0
+pandas>=1.5.0
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+imbalanced-learn>=0.10.0
+
+# Deep Learning
+tensorflow>=2.11.0
+
+# Dataset loader
+ucimlrepo>=0.0.3
+
+# Notebook
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Web app (optional)
+streamlit>=1.20.0
+
+# Serialisation
+pickle5; python_version < "3.8"
