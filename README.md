@@ -180,7 +180,7 @@ Dense(1)   → Sigmoid  →  [0, 1] probability
 ### Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Heart_Disease_Prediction_ANN.git
+git clone https://github.com/MithraKL/Heart_Disease_Prediction_using_ANN.git
 cd Heart_Disease_Prediction_ANN
 ```
 
@@ -230,7 +230,7 @@ python src/predict.py
 
 Click the badge below to open directly in Colab:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_USERNAME/Heart_Disease_Prediction_ANN/blob/main/Heart_Disease_Prediction_ANN.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mithra_KL/Heart_Disease_Prediction_using_ANN/blob/main/Heart_Disease_Prediction_ANN.ipynb)
 
 ---
 
